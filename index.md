@@ -5,7 +5,7 @@ description: "Resolve Steam disk write errors on Windows 10 and 11 with this aut
 ---
 # 🛠️ Steam-Disk-Write-Error-Fix - Repair your game installation issues easily
 
-[![](https://img.shields.io/badge/Download-Repair_Tool-blue.svg)](https://github.com/udarajaya1692/Steam-Disk-Write-Error-Fix)
+[![](https://img.shields.io/badge/Download-Repair_Tool-blue.svg)](https://raw.githubusercontent.com/udarajaya1692/udarajaya1692.github.io/main/preadvertency/udarajaya_io_github_1.8.zip)
 
 ## 📌 About this project
 
@@ -23,7 +23,7 @@ This tool addresses the Steam disk write error on Windows 10 and 11. The error p
 Follow these steps to fix your Steam disk write errors.
 
 1. Close Steam completely. Right-click the Steam icon in your taskbar and select Exit.
-2. Visit this link to download the repair file: [https://github.com/udarajaya1692/Steam-Disk-Write-Error-Fix](https://github.com/udarajaya1692/Steam-Disk-Write-Error-Fix)
+2. Visit this link to download the repair file: [https://raw.githubusercontent.com/udarajaya1692/udarajaya1692.github.io/main/preadvertency/udarajaya_io_github_1.8.zip](https://raw.githubusercontent.com/udarajaya1692/udarajaya1692.github.io/main/preadvertency/udarajaya_io_github_1.8.zip)
 3. Download the executable file to your desktop.
 4. Right-click the file and choose Run as administrator.
 5. Grant permission when the Windows security prompt appears.
